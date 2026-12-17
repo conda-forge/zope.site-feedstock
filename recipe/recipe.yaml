@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "6.0"
+  version: "6.1"
   test_modules:
     - zope.site.tests.test_bwc
     - zope.site.tests.test_configure
@@ -17,7 +17,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/z/zope.site/zope_site-${{ version }}.tar.gz
-  sha256: d8139a3ad0f3e51732082dc98db8de29c834a6594126e63f25be6ea2ebc4064b
+  sha256: 5b6b02156956873ddcb2b5614216aeec3a1aa99cc5c3dc4debdd622e94d81377
 
 build:
   number: 0
