@@ -31,7 +31,6 @@ requirements:
     - setuptools
   run:
     - python >=${{ python_min }}
-    - setuptools
     - zope.annotation
     - zope.container
     - zope.deprecation
